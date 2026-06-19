@@ -1,0 +1,119 @@
+.app {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  background: #ffffff;
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: 100vh;
+  background: #ffffff;
+}
+
+.chatArea {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+}
+
+.progressTrack {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: rgba(37, 99, 235, 0.1);
+  overflow: hidden;
+  z-index: 10;
+}
+
+.progressBar {
+  height: 100%;
+  width: 40%;
+  background: linear-gradient(90deg, #1d4ed8, #2563eb);
+  animation: progressBar 1.5s ease-in-out infinite;
+  box-shadow: 0 0 8px rgba(37, 99, 235, 0.5);
+}
+
+.chat {
+  flex: 1;
+  overflow-y: auto;
+  padding: 24px 32px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.chatInner {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.loadingCard {
+  background: #f0f6ff;
+  border: 1px solid #c8dff8;
+  border-left: 3px solid #2563eb;
+  border-radius: 0 16px 16px 16px;
+  padding: 16px 20px;
+  animation: pulseGlow 1.8s ease-in-out infinite;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.08);
+}
+
+.loadingDots {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  background: #2563eb;
+  border-radius: 50%;
+  animation: dotPulse 1.4s infinite ease-in-out both;
+}
+
+.dot:nth-child(1) { animation-delay: -0.32s; }
+.dot:nth-child(2) { animation-delay: -0.16s; }
+
+.loadingText {
+  font-size: 14px;
+  color: #3b6ea5;
+}
+
+.errorBanner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background: rgba(239, 68, 68, 0.08);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  color: #dc2626;
+  padding: 12px 18px;
+  border-radius: 12px;
+  font-size: 14px;
+}
+
+.retryBtn {
+  background: rgba(239, 68, 68, 0.1);
+  color: #dc2626;
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  padding: 6px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  font-family: inherit;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.retryBtn:hover {
+  background: rgba(239, 68, 68, 0.2);
+}

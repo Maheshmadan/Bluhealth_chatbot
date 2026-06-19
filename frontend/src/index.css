@@ -1,0 +1,112 @@
+:root {
+  --bg-main: #ffffff;
+  --bg-sidebar: #eff6ff;
+  --bg-header: linear-gradient(90deg, #dbeafe 0%, #bfdbfe 100%);
+  --bg-card: #f0f6ff;
+  --bg-input: #f8faff;
+  --accent-blue: #2563eb;
+  --accent-light: #0ea5e9;
+  --primary-blue: #1d4ed8;
+  --border-light: #bfdbfe;
+  --border-medium: #93c5fd;
+  --success: #15803d;
+  --success-bg: #dcfce7;
+  --text-primary: #111827;
+  --text-heading: #1e3a5f;
+  --text-secondary: #3b6ea5;
+  --text-muted: #6b7280;
+  --text-placeholder: #9ca3af;
+  --error: #ef4444;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background: var(--bg-main);
+  color: var(--text-primary);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* Light Theme Scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #bfdbfe;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2563eb;
+}
+
+/* Animations */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes progressBar {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(250%); }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}
+
+@keyframes dotPulse {
+  0%, 80%, 100% { transform: scale(0.6); opacity: 0.4; }
+  40% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes statusDot {
+  0%, 100% { opacity: 1; box-shadow: 0 0 6px #15803d; }
+  50% { opacity: 0.5; box-shadow: 0 0 12px #15803d; }
+}
+
+.app-loading {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, #eff6ff 0%, #ffffff 100%);
+}
+
+.app-loading-card {
+  padding: 18px 24px;
+  border-radius: 12px;
+  border: 1px solid var(--border-light);
+  background: #ffffff;
+  color: var(--text-heading);
+  font-weight: 600;
+  box-shadow: 0 10px 30px rgba(37, 99, 235, 0.1);
+}

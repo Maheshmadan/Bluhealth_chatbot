@@ -1,0 +1,306 @@
+{
+  "source_file": "C:\\Users\\Mahesh A Madan\\Downloads\\BluHealth Medical Review Report 1 (2).docx",
+  "paragraph_count": 43,
+  "table_count": 2,
+  "sections": [
+    {
+      "index": 0,
+      "title": "BluHealth",
+      "style": "",
+      "type": "heading",
+      "content_paragraphs": [
+        {
+          "index": 1,
+          "preview": "Integrated Health Review & Care Coordination",
+          "style": ""
+        },
+        {
+          "index": 2,
+          "preview": "A healthcare initiative of Blue Cloud Softech Solutions Limited",
+          "style": ""
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "title": "Consolidated Medical Review Report",
+      "style": "",
+      "type": "heading"
+    },
+    {
+      "index": 4,
+      "title": "Patient: Mrs. K. Seetha Maha Lakshmi",
+      "style": "",
+      "type": "heading"
+    },
+    {
+      "index": 5,
+      "title": "Age / Sex: 74 years / Female",
+      "style": "",
+      "type": "heading"
+    },
+    {
+      "index": 6,
+      "title": "Review date: May 2026",
+      "style": "",
+      "type": "heading",
+      "content_paragraphs": [
+        {
+          "index": 7,
+          "preview": "This document has been prepared by BluHealth as a care-coordination summary. It consolidates the patient's existing radi",
+          "style": ""
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "title": "1.  Executive Summary",
+      "style": "",
+      "type": "heading",
+      "content_paragraphs": [
+        {
+          "index": 9,
+          "preview": "Most significant current finding: A CT Pulmonary Angiogram dated 20 May 2026 shows an acute pulmonary embolism with near",
+          "style": ""
+        },
+        {
+          "index": 10,
+          "preview": "Background: This is the second documented PE. The first was an acute severe PE in June 2021 (CT obstruction score 34/40)",
+          "style": ""
+        },
+        {
+          "index": 11,
+          "preview": "Central management tension: The acute PE calls for anticoagulation, while the cerebral microbleeds raise intracranial bl",
+          "style": ""
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "title": "2.  Timeline of Key Events",
+      "style": "",
+      "type": "heading"
+    },
+    {
+      "index": 13,
+      "title": "3.  Detailed Findings",
+      "style": "",
+      "type": "heading",
+      "content_paragraphs": [
+        {
+          "index": 14,
+          "preview": "Acute pulmonary embolism (CTPA, 20 May 2026): non-enhancing filling defects in the distal right and left pulmonary arter",
+          "style": ""
+        },
+        {
+          "index": 15,
+          "preview": "Cardiac (Echo, 20 May 2026): EF 55% with preserved LV function; aortic valve sclerosis; dilated right atrium; RV free-wa",
+          "style": ""
+        },
+        {
+          "index": 16,
+          "preview": "Lung tissue (HRCT, 25 May 2026): clear lung parenchyma, no fibrosis, no effusion, minor dependent atelectasis and athero",
+          "style": ""
+        },
+        {
+          "index": 17,
+          "preview": "Brain (MRI, Aug 2025 and May 2026): old lacunar infarcts; Fazekas Grade III chronic small-vessel ischaemic disease; cere",
+          "style": ""
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "title": "4.  Clinical Assessment",
+      "style": "",
+      "type": "heading",
+      "content_paragraphs": [
+        {
+          "index": 19,
+          "preview": "Two active problems run in parallel. First, an acute recurrent pulmonary embolism with right-heart strain - the immediat",
+          "style": ""
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "title": "5.  Recommendations",
+      "style": "",
+      "type": "heading",
+      "content_paragraphs": [
+        {
+          "index": 21,
+          "preview": "Urgent: active management of the acute PE under cardiology, with the anticoagulation decision (whether, which agent, wha",
+          "style": "List Paragraph"
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "title": "Right-heart / pulmonary hypertension follow-up with serial echocardiography.",
+      "style": "List Paragraph",
+      "type": "heading",
+      "content_paragraphs": [
+        {
+          "index": 23,
+          "preview": "Consider evaluation for an underlying cause of recurrent venous thromboembolism (thrombophilia / provoking factors), as ",
+          "style": "List Paragraph"
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "title": "Neurology follow-up with cognitive testing (MoCA / MMSE).",
+      "style": "List Paragraph",
+      "type": "heading"
+    },
+    {
+      "index": 25,
+      "title": "Blood tests: Vitamin B12, Vitamin D, TSH, HbA1c and lipid profile.",
+      "style": "List Paragraph",
+      "type": "heading",
+      "content_paragraphs": [
+        {
+          "index": 26,
+          "preview": "Aggressive control of blood pressure and cholesterol to reduce future stroke risk.",
+          "style": "List Paragraph"
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "title": "6.  Prognosis",
+      "style": "",
+      "type": "heading",
+      "content_paragraphs": [
+        {
+          "index": 28,
+          "preview": "The acute pulmonary embolism is the immediate concern and needs prompt, active treatment; the outlook depends on the res",
+          "style": ""
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "title": "7.  In Plain Language (for the family)",
+      "style": "",
+      "type": "heading",
+      "content_paragraphs": [
+        {
+          "index": 30,
+          "preview": "The most important point: a lung scan on 20 May 2026 shows a new, active blood clot in the lungs - the right lung artery",
+          "style": ""
+        },
+        {
+          "index": 31,
+          "preview": "What is going well: the heart's main pumping chamber still works well (EF 55%); the lung tissue itself is clear; and the",
+          "style": ""
+        },
+        {
+          "index": 32,
+          "preview": "What needs attention: the new lung clot and the strain it puts on the right heart; the fact this is her second clot (so ",
+          "style": ""
+        },
+        {
+          "index": 33,
+          "preview": "The hardest decision: blood-thinning medicine. The fresh lung clot needs blood thinners, but the tiny brain bleeds make ",
+          "style": ""
+        },
+        {
+          "index": 34,
+          "preview": "Why an earlier note said the lungs were “stable”: two lung scans were done days apart. The no-dye scan (HRCT) looked at ",
+          "style": ""
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "title": "8.  Questions to Ask the Doctors",
+      "style": "",
+      "type": "heading",
+      "content_paragraphs": [
+        {
+          "index": 36,
+          "preview": "Given the new lung clot AND the tiny brain bleeds, what is the safest blood-thinner plan right now?",
+          "style": "List Paragraph"
+        },
+        {
+          "index": 37,
+          "preview": "Does the strain on the heart's right side need any treatment beyond treating the clot?",
+          "style": "List Paragraph"
+        },
+        {
+          "index": 38,
+          "preview": "Should we investigate why clots keep forming (a second event now)?",
+          "style": "List Paragraph"
+        },
+        {
+          "index": 39,
+          "preview": "What warning signs - breathlessness, chest pain, leg swelling, weakness - should bring her back urgently?",
+          "style": "List Paragraph"
+        },
+        {
+          "index": 40,
+          "preview": "When are the next heart scan, memory tests and follow-up, and who coordinates them?",
+          "style": "List Paragraph"
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "title": "9.  Plain-language Glossary",
+      "style": "",
+      "type": "heading",
+      "content_paragraphs": [
+        {
+          "index": 42,
+          "preview": "Prepared by BluHealth (a healthcare initiative of Blue Cloud Softech Solutions Limited) as a care-coordination summary b",
+          "style": ""
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "table_index": 0,
+      "rows": 8,
+      "cols": 3,
+      "headers": [
+        "Date",
+        "Investigation",
+        "Key finding"
+      ]
+    },
+    {
+      "table_index": 1,
+      "rows": 13,
+      "cols": 2,
+      "headers": [
+        "Term",
+        "What it means in simple words"
+      ]
+    }
+  ],
+  "section_order": [
+    "BluHealth",
+    "Consolidated Medical Review Report",
+    "Patient: Mrs. K. Seetha Maha Lakshmi",
+    "Age / Sex: 74 years / Female",
+    "Review date: May 2026",
+    "1.  Executive Summary",
+    "2.  Timeline of Key Events",
+    "3.  Detailed Findings",
+    "4.  Clinical Assessment",
+    "5.  Recommendations",
+    "Right-heart / pulmonary hypertension follow-up with serial echocardiography.",
+    "Neurology follow-up with cognitive testing (MoCA / MMSE).",
+    "Blood tests: Vitamin B12, Vitamin D, TSH, HbA1c and lipid profile.",
+    "6.  Prognosis",
+    "7.  In Plain Language (for the family)",
+    "8.  Questions to Ask the Doctors",
+    "9.  Plain-language Glossary"
+  ],
+  "heading_style": "bold_prefix",
+  "brand_color": "006699",
+  "writing_style": "Professional medical review narrative; executive summary uses labeled prefixes; timeline in table format; plain-language section for patient understanding."
+}
